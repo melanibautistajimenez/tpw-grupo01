@@ -397,6 +397,10 @@ footer p {
     transition: background-color 0.2s, color 0.2s;
 }
 
+.btn-eliminar-cita {
+    margin-top: auto;
+}
+
 .btn-eliminar-cita:hover,
 .btn-secundario:hover {
     background-color: var(--color-accent-strong);
