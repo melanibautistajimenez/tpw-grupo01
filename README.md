@@ -7,7 +7,7 @@ Incluye Inicio, Servicios y tarifas, Galería, Nosotros y Contacto y Reservas.
 
 - HTML5 para el contenido y la navegación.
 - CSS3 con variables compartidas, Flexbox, Grid y consultas de medios para el diseño responsive.
-- JavaScript sin frameworks para desplegar el menú en celulares, preparar solicitudes de cita por correo y gestionar un historial local.
+- JavaScript sin frameworks para el menú móvil, el carrusel accesible de Inicio y el formulario de citas con historial local.
 
 Es un sitio estático: no utiliza PHP, backend, base de datos, gestor de paquetes ni proceso de compilación.
 
@@ -17,7 +17,10 @@ Es un sitio estático: no utiliza PHP, backend, base de datos, gestor de paquete
 tpw-grupo01/
 ├── assets/
 │   └── img/
-│       └── logo.jpg
+│       ├── logo.jpg
+│       ├── slide-1.png ... slide-5.png (originales)
+│       └── optimizadas/
+│           └── slide-1.jpg ... slide-5.jpg (versiones web del carrusel)
 ├── css/
 │   ├── variables.css
 │   ├── cabecera.css
@@ -27,6 +30,7 @@ tpw-grupo01/
 │   ├── nosotros.css
 │   └── contacto.css
 ├── js/
+│   ├── carrusel.js
 │   ├── contacto.js
 │   └── menu.js
 ├── pages/
@@ -50,8 +54,10 @@ Abre [Inicio en el servidor local](http://127.0.0.1:8000/) y utiliza el menú pa
 Detén el servidor con `Ctrl+C`. También puedes abrir `index.html` directamente en el navegador;
 el sitio no requiere instalar dependencias.
 
-Las fotografías de la galería se cargan desde Pinterest y los vídeos se insertan desde YouTube;
-su disponibilidad depende de la conexión y del proveedor externo. El logo sí está en `assets/img/`.
+El carrusel usa versiones JPEG optimizadas de las cinco fotografías originales para reducir la
+carga inicial; los PNG originales se conservan en `assets/img/`. Las fotografías del catálogo de
+la galería se cargan desde Pinterest y los vídeos se insertan desde YouTube, por lo que esos
+recursos dependen de la conexión y del proveedor externo. El logo está en `assets/img/`.
 
 El formulario valida los campos y genera un enlace `mailto:` con los datos de la solicitud.
 El visitante abre su aplicación de correo, revisa y envía el mensaje. El sitio no envía correos

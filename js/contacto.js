@@ -114,8 +114,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Evento para eliminar una solicitud individual (Delegación de eventos)
   listaSolicitudes.addEventListener('click', (evento) => {
-    if (evento.target.classList.contains('btn-eliminar-cita')) {
-      const idEliminar = Number(evento.target.dataset.id);
+    const botonVerMas = evento.target.closest('.btn-ver-mas');
+    if (botonVerMas && listaSolicitudes.contains(botonVerMas)) {
+      const textoDetalle = document.getElementById(botonVerMas.getAttribute('aria-controls'));
+      const expandido = botonVerMas.getAttribute('aria-expanded') === 'true';
+      textoDetalle.classList.toggle('expandido', !expandido);
+      botonVerMas.setAttribute('aria-expanded', String(!expandido));
+      botonVerMas.textContent = expandido ? 'Ver más' : 'Ver menos';
+      return;
+    }
+
+    const botonEliminar = evento.target.closest('.btn-eliminar-cita');
+    if (botonEliminar && listaSolicitudes.contains(botonEliminar)) {
+      const idEliminar = Number(botonEliminar.dataset.id);
       solicitudes = solicitudes.filter((item) => item.id !== idEliminar);
       guardarEnStorage();
       renderizarSolicitudes();
@@ -193,7 +204,32 @@ document.addEventListener('DOMContentLoaded', () => {
         const parrafo = document.createElement('p');
         const titulo = document.createElement('strong');
         titulo.textContent = etiqueta;
-        parrafo.append(titulo, document.createTextNode(' ' + valor));
+        parrafo.append(titulo, document.createTextNode(' '));
+
+        if (etiqueta === 'Detalle:') {
+          const textoDetalle = document.createElement('span');
+          textoDetalle.className = 'detalle-cita-texto';
+          textoDetalle.id = `detalle-cita-${cita.id}`;
+          textoDetalle.textContent = valor;
+          parrafo.appendChild(textoDetalle);
+          tarjeta.appendChild(parrafo);
+
+          const botonVerMas = document.createElement('button');
+          botonVerMas.type = 'button';
+          botonVerMas.className = 'btn-ver-mas';
+          botonVerMas.textContent = 'Ver más';
+          botonVerMas.setAttribute('aria-controls', textoDetalle.id);
+          botonVerMas.setAttribute('aria-expanded', 'false');
+          botonVerMas.hidden = true;
+          tarjeta.appendChild(botonVerMas);
+
+          requestAnimationFrame(() => {
+            botonVerMas.hidden = textoDetalle.scrollHeight <= textoDetalle.clientHeight + 1;
+          });
+          return;
+        }
+
+        parrafo.append(document.createTextNode(valor));
         tarjeta.appendChild(parrafo);
       });
 

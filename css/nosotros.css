@@ -19,7 +19,7 @@ main {
 main h2 {
     margin: 0 0 15px;
     color: var(--color-primary-dark);
-    font-size: 28px;
+    font-size: 31px;
 }
 
 main p {
@@ -33,14 +33,14 @@ main p {
 }
 
 .presentacion h2 {
-    font-size: 35px;
+    font-size: 38px;
     text-transform: uppercase;
     letter-spacing: 1px;
 }
 
 .presentacion p {
     margin: 0;
-    font-size: 1rem;
+    font-size: calc(1rem + 3px);
 }
 
 /* Texto de la historia y logo en dos columnas. */
@@ -63,7 +63,7 @@ main p {
     display: block;
     margin-bottom: 10px;
     color: var(--color-accent-strong);
-    font-size: 1rem;
+    font-size: calc(1rem + 3px);
     font-weight: bold;
     letter-spacing: 1px;
 }
@@ -97,7 +97,7 @@ main p {
     margin-top: 15px;
     color: var(--color-accent-strong);
     font-family: var(--font-family-heading);
-    font-size: 21px;
+    font-size: 24px;
     font-style: italic;
 }
 
@@ -145,7 +145,7 @@ main p {
 
 .tarjeta-valor h3 {
     margin: 16px 0 10px;
-    font-size: 20px;
+    font-size: 23px;
 }
 
 .tarjeta-valor p {
@@ -199,7 +199,7 @@ footer {
     background-color: var(--color-footer-bg);
     color: var(--color-text-light);
     text-align: center;
-    font-size: 1rem;
+    font-size: calc(1rem + 3px);
 }
 
 footer p {
@@ -220,7 +220,7 @@ footer p {
     }
 
     .presentacion h2 {
-        font-size: 28px;
+        font-size: 31px;
     }
 
     .texto-historia,

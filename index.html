@@ -4,18 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Finas Nails - Estudio de Belleza</title>
+    <meta name="description" content="Descubre los servicios de manicure, pedicure y nail art de Finas Nails. Explora diseños y prepara tu solicitud de cita.">
     <!-- Variables compartidas, estilos de Inicio y encabezado común. -->
-    <link rel="stylesheet" href="css/variables.css?v=4">
-    <link rel="stylesheet" href="css/estilos.css?v=4">
-    <link rel="stylesheet" href="css/cabecera.css?v=4">
-    <script src="js/menu.js?v=4" defer></script>
+    <link rel="stylesheet" href="css/variables.css?v=5">
+    <link rel="stylesheet" href="css/estilos.css?v=14">
+    <link rel="stylesheet" href="css/cabecera.css?v=10">
+    <script src="js/menu.js?v=5" defer></script>
+    <script src="js/carrusel.js?v=3" defer></script>
 </head>
 <body>
 
     <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
     <header>
-        <h1>Finas Nails</h1>
-        <p>Estudio de Belleza y Arte en Uñas</p>
+        <a class="marca" href="index.html" aria-label="Finas Nails, inicio"><img src="assets/img/logo.jpg" alt=""></a>
+        <div class="marca-texto">
+            <h1>Finas Nails</h1>
+            <p>Estudio de Belleza y Arte en Uñas</p>
+        </div>
 
         <!-- Navegación entre páginas del sitio web -->
         <button type="button" class="menu-boton" aria-controls="menu-principal" aria-expanded="false" hidden>
@@ -35,19 +40,84 @@
 
     <!-- SECCIÓN PRINCIPAL DE INICIO -->
     <main>
-        <section id="inicio">
-            <h2>Tus manos, tu estilo</h2>
-            <p class="subtitulo">Manicure, pedicure y diseños para ti</p>
-            <p>Descubre la experiencia de lucir unas uñas elegantes, cuidadas y con los mejores diseños personalizados.</p>
+        <section id="inicio" class="carrusel-inicio" aria-label="Servicios destacados de Finas Nails">
+            <div class="carrusel-pista" aria-live="off">
+                <article class="diapositiva activa" role="group" aria-roledescription="diapositiva" aria-label="1 de 5">
+                    <figure class="diapositiva-foto">
+                        <img src="assets/img/optimizadas/slide-1.jpg?v=1" alt="Manicura rosa con diseño floral mientras una especialista decora una uña" width="1672" height="941" decoding="async" fetchpriority="high">
+                    </figure>
+                    <div class="diapositiva-contenido">
+                        <p class="subtitulo">Cuidado que se nota</p>
+                        <h2>Manos que hablan de ti</h2>
+                        <p>Un manicure delicado y luminoso para acompañar tu estilo todos los días.</p>
+                        <a href="pages/servicios.html" class="boton">DESCUBRE NUESTROS SERVICIOS</a>
+                    </div>
+                </article>
 
-            <!-- Logo de Finas Nails desde tu carpeta local -->
-            <figure>
-                <img src="assets/img/logo.jpg" alt="Logo de Finas Nails Estudio" width="350">
-                <figcaption>Diseños exclusivos para resaltar tu elegancia diaria.</figcaption>
-            </figure>
+                <article class="diapositiva" role="group" aria-roledescription="diapositiva" aria-label="2 de 5" aria-hidden="true" inert>
+                    <figure class="diapositiva-foto">
+                        <img src="assets/img/optimizadas/slide-2.jpg?v=1" alt="Manos y pies con esmaltes multicolores entre flores" width="1672" height="941" loading="lazy" decoding="async">
+                    </figure>
+                    <div class="diapositiva-contenido">
+                        <p class="subtitulo">Un momento para ti</p>
+                        <h2>Renueva tus pasos</h2>
+                        <p>Regálate un pedicure relajante y deja que cada detalle te haga sentir especial.</p>
+                        <a href="pages/servicios.html" class="boton">DESCUBRE NUESTROS SERVICIOS</a>
+                    </div>
+                </article>
 
-            <!-- Un enlace puede verse como un botón usando CSS -->
-            <a href="pages/contacto.html" class="boton">¡Reserva tu cita aquí!</a>
+                <article class="diapositiva" role="group" aria-roledescription="diapositiva" aria-label="3 de 5" aria-hidden="true" inert>
+                    <figure class="diapositiva-foto">
+                        <img src="assets/img/optimizadas/slide-3.jpg?v=1" alt="Pedicura con esmalte rojo brillante aplicada por una especialista" width="1672" height="941" loading="lazy" decoding="async">
+                    </figure>
+                    <div class="diapositiva-contenido">
+                        <p class="subtitulo">Pedicura con color intenso</p>
+                        <h2>Rojo que resalta</h2>
+                        <p>Un pedicure prolijo con esmalte brillante para lucir unos pies impecables.</p>
+                        <a href="pages/servicios.html" class="boton">DESCUBRE NUESTROS SERVICIOS</a>
+                    </div>
+                </article>
+
+                <article class="diapositiva" role="group" aria-roledescription="diapositiva" aria-label="4 de 5" aria-hidden="true" inert>
+                    <figure class="diapositiva-foto">
+                        <img src="assets/img/optimizadas/slide-4.jpg?v=1" alt="Pedicura con esmalte rosa brillante durante su aplicación" width="1672" height="941" loading="lazy" decoding="async">
+                    </figure>
+                    <div class="diapositiva-contenido">
+                        <p class="subtitulo">Relájate y renueva tu estilo</p>
+                        <h2>Un rosa que enamora</h2>
+                        <p>Disfruta un pedicure spa con un acabado brillante y cuidado en cada detalle.</p>
+                        <a href="pages/servicios.html" class="boton">DESCUBRE NUESTROS SERVICIOS</a>
+                    </div>
+                </article>
+
+                <article class="diapositiva" role="group" aria-roledescription="diapositiva" aria-label="5 de 5" aria-hidden="true" inert>
+                    <figure class="diapositiva-foto">
+                        <img src="assets/img/optimizadas/slide-5.jpg?v=1" alt="Manicura y pedicura rosa con una margarita blanca" width="1620" height="971" loading="lazy" decoding="async">
+                    </figure>
+                    <div class="diapositiva-contenido">
+                        <p class="subtitulo">Tu espacio de belleza</p>
+                        <h2>Una experiencia para disfrutar</h2>
+                        <p>Déjate consentir con atención personalizada en un ambiente pensado para ti.</p>
+                        <a href="pages/contacto.html" class="boton">RESERVA TU CITA</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="carrusel-controles" aria-label="Controles del carrusel">
+                <button class="carrusel-flecha carrusel-anterior" type="button" aria-label="Mostrar diapositiva anterior">
+                    <span aria-hidden="true">&#8249;</span>
+                </button>
+                <div class="carrusel-indicadores" role="group" aria-label="Elegir diapositiva">
+                    <button type="button" class="indicador activo" aria-label="Mostrar diapositiva 1" aria-current="true"></button>
+                    <button type="button" class="indicador" aria-label="Mostrar diapositiva 2"></button>
+                    <button type="button" class="indicador" aria-label="Mostrar diapositiva 3"></button>
+                    <button type="button" class="indicador" aria-label="Mostrar diapositiva 4"></button>
+                    <button type="button" class="indicador" aria-label="Mostrar diapositiva 5"></button>
+                </div>
+                <button class="carrusel-flecha carrusel-siguiente" type="button" aria-label="Mostrar diapositiva siguiente">
+                    <span aria-hidden="true">&#8250;</span>
+                </button>
+            </div>
         </section>
 
         <section id="beneficios">
